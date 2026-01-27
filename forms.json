@@ -1,0 +1,24 @@
+{
+  "version": 1,
+  "updated": "2026-01-26",
+  "forms": [
+    {
+      "id": "af457-hazard-report",
+      "title": "AF Form 457 – Hazard Report",
+      "category": "Safety",
+      "url": "https://jgrimm24.github.io/common-use-forms/forms/AF457-Hazard-Report.pdf"
+    },
+    {
+      "id": "daf978-supervisors-mishap",
+      "title": "DAF Form 978 – Supervisors Mishap Report",
+      "category": "Mishap",
+      "url": "https://jgrimm24.github.io/common-use-forms/forms/DAF978-Supervisors-Mishap.pdf"
+    },
+    {
+      "id": "dd2977-deliberate-risk",
+      "title": "DD Form 2977 – Deliberate Risk Assessment",
+      "category": "Risk Management",
+      "url": "https://jgrimm24.github.io/common-use-forms/forms/DD2977-Deliberate-Risk-Assessment.pdf"
+    }
+  ]
+}
